@@ -325,7 +325,7 @@
       "Writing"
     ],
     "activity_status": "Active",
-    "last_commit": "November 2026",
+    "last_commit": "December 2026",
     "description_source": "readme",
     "eligible": true,
     "status_rank": 1,
@@ -646,7 +646,7 @@
       "UI Design",
       "Writing"
     ],
-    "activity_status": "Active",
+    "activity_status": "Stale",
     "last_commit": "June 2026",
     "description_source": "readme",
     "eligible": false,
@@ -2231,7 +2231,7 @@
       "Research"
     ],
     "activity_status": "Active",
-    "last_commit": "November 2026",
+    "last_commit": "December 2026",
     "description_source": "readme",
     "eligible": false,
     "status_rank": 1,
