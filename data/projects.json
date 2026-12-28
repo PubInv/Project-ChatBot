@@ -1920,7 +1920,7 @@
     "project": "Project #73: Ferrofluid Pump With Only Fluid Moving Parts",
     "status": "Progress but Inactive",
     "synopsis": "A proposed ferrofluid pump that rotates a water blobs to pump ferrofluid with no moving parts",
-    "summary": "Ferrofluid Pump July 7th Using Rob's pump with three electromagnets and one permanent magnet at priming, with a 10 amp power supply, with a period of 300 ms and {0.0,0.4} interval timing, we measured 8 grams per minute, the best that we have yet. Previously Ferrofluid pump with rotating water blobs and no moving parts A video of best results: The Latest Version Our latest multi-magnet version (which has not yet been tested) is here: The Boat-Pump Idea This idea seems to work: As a prelude to the 7-circle pump described in the technical paper you can find in the \"doc\" directory here, we are attempting to make a very, very simple, pump. The images below represent our simple \"pump\" idea.",
+    "summary": "Ferrofluid Pump The SCAD simulation studio models the inlet and six magnetic frames from and includes an interactive viewer, side videos and rebuild instructions. July 7th Using Rob's pump with three electromagnets and one permanent magnet at priming, with a 10 amp power supply, with a period of 300 ms and {0.0,0.4} interval timing, we measured 8 grams per minute, the best that we have yet. Previously Ferrofluid pump with rotating water blobs and no moving parts A video of best results: The Latest Version Our latest multi-magnet version (which has not yet been tested) is here: The Boat-Pump Idea This idea seems to work: As a prelude to the 7-circle pump described in the technical paper you can find in the \"doc\" directory here, we are attempting to make a very, very simple, pump.",
     "link": "https://github.com/PubInv/ferrofluid-pump",
     "category": "Machines",
     "priority": 5.0,
@@ -1937,6 +1937,7 @@
       "Physics"
     ],
     "readme_skills": [
+      "3D CAD",
       "Communication",
       "Electrical Engineering",
       "Electromechanical Design",
